@@ -1,0 +1,7 @@
+# Public config. Counties only. The real boxes live in config.local.yaml (gitignored).
+region: eastern Connecticut
+counties: [Windham, New London]
+target: abandoned 19th-century farm or mill site under forest
+tile_m: 2000
+overlap_m: 100
+min_forest: 0.8

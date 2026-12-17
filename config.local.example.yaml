@@ -1,0 +1,7 @@
+# Copy to config.local.yaml (gitignored) and put your own search area in. Never commit the real one.
+sites:
+  my_area:
+    lat: 0.0        # centre of a 10 km block, decimal degrees
+    lon: 0.0
+scan_site: my_area
+extra_boxes: []     # optional: [{epsg: 26918, box: [xmin, ymin, xmax, ymax]}]
